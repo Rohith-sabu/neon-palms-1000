@@ -1,15 +1,15 @@
 {
-  "name": "neon-palms-1000",
+  "name": "neon-palms-living-world",
   "version": "1.0.0",
-  "description": "Neon Palms Open-World 3D Browser Simulation",
+  "description": "Full-stack 3D/2D India & World Living Simulation with WebSocket Multiplayer, Cloud Saves, and AI NPC Server",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
   "dependencies": {
-    "express": "^4.19.2"
-  },
-  "engines": {
-    "node": ">=18.0.0"
+    "express": "^4.19.2",
+    "ws": "^8.18.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5"
   }
 }
